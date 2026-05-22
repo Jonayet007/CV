@@ -5,12 +5,12 @@ body {
   line-height: 1.6;
 }
 
-/* Profile Section Centered */
+
 .profile-section {
   display: flex;
-  flex-direction: column;   /* সবকিছু column আকারে */
-  align-items: center;      /* center horizontally */
-  text-align: center;       /* text center */
+  flex-direction: column;   
+  align-items: center;      
+  text-align: center;      
   gap: 15px;
   margin-bottom: 30px;
 }
@@ -43,9 +43,9 @@ body {
   color: #444;
 }
 
-/* Sections serial wise */
+
 .Info, .Extra {
-  display: block;   /* flex বাদ দিয়ে block */
+  display: block;  
   margin-top: 30px;
 }
 
@@ -108,7 +108,7 @@ th {
   background-color: #f0f4ff;
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
   body {
     margin: 10px;
